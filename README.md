@@ -150,8 +150,8 @@ Licensed under the **MIT License** — feel free to use and modify.
 
 ## 👨‍💻 Author
 
-**Rakesh-0211**  
-GitHub: https://github.com/Rakesh-0211/Draw_with_me  
+**Amajad Ali**  
+GitHub: https://github.com/Alizah09/Draw_with_me  
 Project Deployment: https://draw-with-me-h09i.onrender.com/
 
 ---
